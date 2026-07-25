@@ -69,7 +69,7 @@ streamlit run app.py
 
 ## 🎥 Demo
 
-[Live Demo](https://olist-intelligence-kvkf2qmf2jkv9mr8mdrxxe.streamlit.app/)
+[Live Demo](https://olist-intelligence-6th.streamlit.app/)
 
 🤝 Contributing
 
